@@ -1,0 +1,17 @@
+name: binodes-bsc-risk
+type: remote
+meta:
+  category: finance
+  tags:
+    - bsc
+    - crypto
+    - risk
+    - x402
+    - remote
+about:
+  title: BiNodes BSC Risk
+  description: BSC token risk and evidence for AI agents: free pre-buy check plus x402 per-call rotation and wallet profile tools.
+  icon: https://x402.binodes.com/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://x402.binodes.com/mcp
